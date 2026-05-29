@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Kanban PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4a90e2">
+    <!-- Arquivo CSS Externo -->
+    <link rel="stylesheet" href="static/index.css">
+</head>
+<body>
+
+    <!-- Cabeçalho do Aplicativo -->
+    <header class="app-header">
+        <h1>📋 Kanban Board</h1>
+        <div class="add-task-container">
+            <input type="text" id="task-input" placeholder="Nova tarefa...">
+            <button id="add-btn">Adicionar</button>
+        </div>
+    </header>
+
+    <!-- Container das Colunas do Kanban -->
+    <main class="kanban-container">
+        
+        <!-- Coluna: A Fazer -->
+        <section class="column" id="todo-column">
+            <div class="column-header todo">
+                <h2>A Fazer</h2>
+                <span class="counter" id="todo-counter">0</span>
+            </div>
+            <div class="task-list" id="todo-list">
+                <!-- As tarefas serão inseridas aqui via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Coluna: Em Andamento -->
+        <section class="column" id="doing-column">
+            <div class="column-header doing">
+                <h2>Em Andamento</h2>
+                <span class="counter" id="doing-counter">0</span>
+            </div>
+            <div class="task-list" id="doing-list">
+                <!-- As tarefas serão inseridas aqui via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Coluna: Concluído -->
+        <section class="column" id="done-column">
+            <div class="column-header done">
+                <h2>Concluído</h2>
+                <span class="counter" id="done-counter">0</span>
+            </div>
+            <div class="task-list" id="done-list">
+                <!-- As tarefas serão inseridas aqui via JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Arquivo JavaScript Externo -->
+    <script src="static/index.js"></script>
+</body>
+</html>
